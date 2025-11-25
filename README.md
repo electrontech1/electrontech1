@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @electrontech1 a student at the Lagos State University of Science and Technology(LASUSTECH), currently live in Lagos, Nigeria. 
+- 👋 Hi, I’m @electrontech1 a student at the Lagos State University of Science and Technology(LASUSTECH), currently living in Lagos, Nigeria. 
 - 👀 I’m interested in ... everything about programming
 - 🌱 I’m currently learning ... html,css and java sript.
 - 💞️ I’m looking to collaborate on ... other forms of programming languages

@@ -31,7 +31,7 @@ I'm an Electrical and Electronic Engineering (EEE) student building practical sk
 - 🐙 **GitHub:** [@electrontech1](https://github.com/electrontech1)
 - 💼 **LinkedIn:** [Ajibola Eniola](https://www.linkedin.com/in/eniola-ajibola/)
 - 🏴 **Hack The Box:** [My Profile](https://profile.hackthebox.com/profile/019d6a41-d8b8-727c-87e9-b4f9c0e74165)
-- ▶️ **YouTube:** [@officialelectron_1](https://www.youtube.com/@officialelectron_1)
+- ▶️ **YouTube:** [@officialelectron_1](https://www.youtube.com/@officialelectron_01)
 - 💬 **Discord:** [Connect with me](https://discord.com/users/1242578465480376435)
 - 📧 **Email:** [electronlinux01@gmail.com](mailto:electronlinux01@gmail.com)
 
